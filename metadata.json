@@ -1,0 +1,7 @@
+{
+  "name": "SwiftClock AI",
+  "description": "A mobile-first smart time clock application with employee self-onboarding and AI-powered administrative insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
